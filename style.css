@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#080a18;color:#f5efff;font-family:Georgia,serif;overflow:hidden}#game{position:fixed;inset:0}canvas{display:block}.panel{position:fixed;z-index:5;top:50%;left:50%;transform:translate(-50%,-50%);width:min(550px,92vw);padding:28px;text-align:center;background:linear-gradient(145deg,#0d1026f5,#241b3bf2);border:1px solid #bda7e877;border-radius:18px;box-shadow:0 20px 80px #000b}.hidden{display:none!important}h1{font-size:clamp(26px,5vw,45px);letter-spacing:2px;text-shadow:0 0 20px #a68bff}.moon{font-size:55px;color:#e2d5ff;text-shadow:0 0 30px #a58aff}small{color:#c4b2ed;letter-spacing:1px}button{padding:12px 22px;margin:7px;border:0;border-radius:8px;background:linear-gradient(100deg,#8063c9,#b89de8);color:white;font-weight:bold;cursor:pointer}button:hover{filter:brightness(1.2)}label{display:block;text-align:right;margin:12px}input,select{display:block;width:100%;padding:10px;margin-top:5px;background:#17152a;color:white;border:1px solid #766394;border-radius:7px}#hud{position:fixed;z-index:3;inset:0;padding:16px;pointer-events:none}.top{display:flex;justify-content:space-between;gap:8px}.top span,#objective{background:#090b1dcc;border:1px solid #9b83ff66;padding:10px;border-radius:8px}.top button{pointer-events:auto;margin:0}#hud>small{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);white-space:nowrap}.toast{position:fixed;z-index:8;bottom:60px;left:50%;transform:translateX(-50%);background:#201a37;padding:12px 20px;border:1px solid #a58ae8;border-radius:9px}
+/* Mobile game controls */
+.mobile-controls{position:fixed;z-index:4;inset:0;pointer-events:none;touch-action:none}
+.stick-area{position:absolute;left:22px;bottom:28px;width:142px;height:142px;pointer-events:auto;touch-action:none}
+.stick-base{position:absolute;inset:0;border-radius:50%;background:#d8ceff22;border:2px solid #d8ceff88;backdrop-filter:blur(4px)}
+.stick-knob{position:absolute;width:58px;height:58px;left:40px;top:40px;border-radius:50%;background:#c9b4ffbb;border:2px solid #fff;box-shadow:0 2px 15px #0008}
+.mobile-actions{position:absolute;right:18px;bottom:28px;display:flex;align-items:flex-end;gap:9px;pointer-events:auto}
+.mobile-actions button{width:58px;height:58px;border-radius:50%;padding:0;margin:0;font-size:20px;background:#57417fcc;border:1px solid #e1d3ff;touch-action:none}
+.mobile-fullscreen{position:absolute;right:18px;top:76px;width:42px;height:42px;padding:0;margin:0;pointer-events:auto;background:#302747dd}
+@media (pointer:coarse),(max-width:800px){
+ #hud>small{display:none}
+ .top{font-size:12px}
+ .top span{padding:7px}
+ #objective{max-width:65%;font-size:12px}
+ .panel{max-height:88dvh;overflow:auto;padding:22px 18px}
+}
+@media (orientation:portrait) and (max-width:800px){
+ #game:after{content:"لأفضل تجربة، أَديري الهاتف إلى الوضع الأفقي";position:fixed;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;background:#080a18eF;color:white;font-size:18px;pointer-events:none}
+}

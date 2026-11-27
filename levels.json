@@ -1,0 +1,282 @@
+{
+  "title": "Shards of the Crescent",
+  "chapters": [
+    {
+      "id": 1,
+      "name": "غابة الأسرار",
+      "biome": "forest",
+      "levels": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "name": "صحراء الزمن",
+      "biome": "desert",
+      "levels": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": 3,
+      "name": "مملكة البلّور",
+      "biome": "crystal",
+      "levels": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 4,
+      "name": "قلعة الظلال",
+      "biome": "shadow",
+      "levels": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 5,
+      "name": "مملكة الجليد",
+      "biome": "ice",
+      "levels": [
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "chapter_name": "غابة الأسرار",
+      "biome": "forest",
+      "title": "البوابة 01",
+      "riddle": "أحمل جذوراً ولا أمشي، وأمد ذراعي بلا يدين. من أنا؟",
+      "answer": "tree",
+      "answer_ar": "شجرة",
+      "hint": "فكري في شيء يرتبط بـ الطبيعة"
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "chapter_name": "غابة الأسرار",
+      "biome": "forest",
+      "title": "البوابة 02",
+      "riddle": "أضيء في النهار وأختفي حين يحل الليل. من أنا؟",
+      "answer": "sun",
+      "answer_ar": "شمس",
+      "hint": "فكري في شيء يرتبط بـ الطبيعة"
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "chapter_name": "غابة الأسرار",
+      "biome": "forest",
+      "title": "البوابة 03",
+      "riddle": "كلما أخذت مني كبرت. ما أنا؟",
+      "answer": "hole",
+      "answer_ar": "حفرة",
+      "hint": "فكري في شيء يرتبط بـ الطبيعة"
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "chapter_name": "غابة الأسرار",
+      "biome": "forest",
+      "title": "البوابة 04",
+      "riddle": "لي أسنان ولا أعض، وأفتح ما كان مغلقاً. ما أنا؟",
+      "answer": "key",
+      "answer_ar": "مفتاح",
+      "hint": "فكري في شيء يرتبط بـ الطبيعة"
+    },
+    {
+      "id": 5,
+      "chapter": 2,
+      "chapter_name": "صحراء الزمن",
+      "biome": "desert",
+      "title": "البوابة 05",
+      "riddle": "أجري بلا قدمين وأغني بلا فم. من أنا؟",
+      "answer": "river",
+      "answer_ar": "نهر",
+      "hint": "فكري في شيء يرتبط بـ الزمن والرمال"
+    },
+    {
+      "id": 6,
+      "chapter": 2,
+      "chapter_name": "صحراء الزمن",
+      "biome": "desert",
+      "title": "البوابة 06",
+      "riddle": "أولد من الرمل وأختفي في الماء. من أنا؟",
+      "answer": "glass",
+      "answer_ar": "زجاج",
+      "hint": "فكري في شيء يرتبط بـ الزمن والرمال"
+    },
+    {
+      "id": 7,
+      "chapter": 2,
+      "chapter_name": "صحراء الزمن",
+      "biome": "desert",
+      "title": "البوابة 07",
+      "riddle": "أقيس ما لا يمكن إيقافه. ما أنا؟",
+      "answer": "time",
+      "answer_ar": "زمن",
+      "hint": "فكري في شيء يرتبط بـ الزمن والرمال"
+    },
+    {
+      "id": 8,
+      "chapter": 2,
+      "chapter_name": "صحراء الزمن",
+      "biome": "desert",
+      "title": "البوابة 08",
+      "riddle": "أعود إليك بما تقوله دون لسان. ما أنا؟",
+      "answer": "echo",
+      "answer_ar": "صدى",
+      "hint": "فكري في شيء يرتبط بـ الزمن والرمال"
+    },
+    {
+      "id": 9,
+      "chapter": 3,
+      "chapter_name": "مملكة البلّور",
+      "biome": "crystal",
+      "title": "البوابة 09",
+      "riddle": "شفاف كالماء وقاسٍ كالحجر. ما أنا؟",
+      "answer": "crystal",
+      "answer_ar": "بلور",
+      "hint": "فكري في شيء يرتبط بـ الضوء والشفافية"
+    },
+    {
+      "id": 10,
+      "chapter": 3,
+      "chapter_name": "مملكة البلّور",
+      "biome": "crystal",
+      "title": "البوابة 10",
+      "riddle": "أكسر الضوء إلى ألوان كثيرة. ما أنا؟",
+      "answer": "prism",
+      "answer_ar": "منشور",
+      "hint": "فكري في شيء يرتبط بـ الضوء والشفافية"
+    },
+    {
+      "id": 11,
+      "chapter": 3,
+      "chapter_name": "مملكة البلّور",
+      "biome": "crystal",
+      "title": "البوابة 11",
+      "riddle": "أحفظ الأسرار في داخلي وأفتحها بنور. ما أنا؟",
+      "answer": "book",
+      "answer_ar": "كتاب",
+      "hint": "فكري في شيء يرتبط بـ الضوء والشفافية"
+    },
+    {
+      "id": 12,
+      "chapter": 3,
+      "chapter_name": "مملكة البلّور",
+      "biome": "crystal",
+      "title": "البوابة 12",
+      "riddle": "كلما أضأت المكان اختفيت أنا. ما أنا؟",
+      "answer": "shadow",
+      "answer_ar": "ظل",
+      "hint": "فكري في شيء يرتبط بـ الضوء والشفافية"
+    },
+    {
+      "id": 13,
+      "chapter": 4,
+      "chapter_name": "قلعة الظلال",
+      "biome": "shadow",
+      "title": "البوابة 13",
+      "riddle": "أقف بلا ساقين وأحرس أبواباً كثيرة. ما أنا؟",
+      "answer": "wall",
+      "answer_ar": "جدار",
+      "hint": "فكري في شيء يرتبط بـ الأسرار والحراسة"
+    },
+    {
+      "id": 14,
+      "chapter": 4,
+      "chapter_name": "قلعة الظلال",
+      "biome": "shadow",
+      "title": "البوابة 14",
+      "riddle": "أملك وجهاً ويدين ولا أتكلم. ما أنا؟",
+      "answer": "clock",
+      "answer_ar": "ساعة",
+      "hint": "فكري في شيء يرتبط بـ الأسرار والحراسة"
+    },
+    {
+      "id": 15,
+      "chapter": 4,
+      "chapter_name": "قلعة الظلال",
+      "biome": "shadow",
+      "title": "البوابة 15",
+      "riddle": "أبتلع الضوء ولا أشبع. ما أنا؟",
+      "answer": "darkness",
+      "answer_ar": "ظلام",
+      "hint": "فكري في شيء يرتبط بـ الأسرار والحراسة"
+    },
+    {
+      "id": 16,
+      "chapter": 4,
+      "chapter_name": "قلعة الظلال",
+      "biome": "shadow",
+      "title": "البوابة 16",
+      "riddle": "أحرس العرش ولا أملك تاجاً. من أنا؟",
+      "answer": "guardian",
+      "answer_ar": "حارس",
+      "hint": "فكري في شيء يرتبط بـ الأسرار والحراسة"
+    },
+    {
+      "id": 17,
+      "chapter": 5,
+      "chapter_name": "مملكة الجليد",
+      "biome": "ice",
+      "title": "البوابة 17",
+      "riddle": "أولد من الغيوم وأسقط بلا جناحين. ما أنا؟",
+      "answer": "snow",
+      "answer_ar": "ثلج",
+      "hint": "فكري في شيء يرتبط بـ البرد والسماء"
+    },
+    {
+      "id": 18,
+      "chapter": 5,
+      "chapter_name": "مملكة الجليد",
+      "biome": "ice",
+      "title": "البوابة 18",
+      "riddle": "أذوب حين أعانق الدفء. ما أنا؟",
+      "answer": "ice",
+      "answer_ar": "جليد",
+      "hint": "فكري في شيء يرتبط بـ البرد والسماء"
+    },
+    {
+      "id": 19,
+      "chapter": 5,
+      "chapter_name": "مملكة الجليد",
+      "biome": "ice",
+      "title": "البوابة 19",
+      "riddle": "ألمع في السماء وأرشد المسافر. ما أنا؟",
+      "answer": "star",
+      "answer_ar": "نجمة",
+      "hint": "فكري في شيء يرتبط بـ البرد والسماء"
+    },
+    {
+      "id": 20,
+      "chapter": 5,
+      "chapter_name": "مملكة الجليد",
+      "biome": "ice",
+      "title": "البوابة 20",
+      "riddle": "أجمع الليل والنور في قوس واحد. ما أنا؟",
+      "answer": "crescent",
+      "answer_ar": "هلال",
+      "hint": "فكري في شيء يرتبط بـ البرد والسماء"
+    }
+  ]
+}

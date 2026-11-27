@@ -1,0 +1,15 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shards of the Crescent</title><link rel="stylesheet" href="style.css"></head><body><div id="game"></div>
+<div id="hud" class="hidden"><div class="top"><span id="chapter"></span><span id="level"></span><button id="sound">♫ الصوت: تشغيل</button></div><p id="objective">استكشفي العالم وابحثي عن سر البوابة.</p><small>WASD / الأسهم للحركة • F للغز • E لفتح البوابة بعد أخذ المفتاح • ESC للقائمة</small></div>
+<section id="menu" class="panel"><div class="moon">☾</div><small>A FANTASY REALM BEYOND THE GATES</small><h1>SHARDS OF THE CRESCENT</h1><p>عشرون عالماً... وهلال واحد يخفي السر الأخير</p><button id="new">ابدئي الرحلة</button><button id="continue">متابعة الرحلة</button><button id="customOpen">تصميم الشخصية</button></section>
+<section id="custom" class="panel hidden"><h2>اصنعي شخصيتك</h2><label>الاسم<input id="name" value="Traveler"></label><label>لون الزي<input id="color" type="color" value="#8d78d6"></label><label>لون الشعر<input id="hair" type="color" value="#241b35"></label><label>الأسلوب<select id="style"><option>مستكشف</option><option>ملكي</option><option>ساحر</option><option>مستقبلي</option></select></label><button id="save">حفظ الشخصية</button><button id="back">رجوع</button></section>
+<section id="puzzle" class="panel hidden"><small>THE KEY IS HIDDEN IN THE ANSWER</small><h2 id="pTitle"></h2><p id="question"></p><input id="answer" placeholder="الإجابة بالعربية أو الإنجليزية"><p id="hint"></p><p id="feedback"></p><button id="hintBtn">تلميح</button><button id="check">تحققي من الإجابة</button><button id="close">إغلاق</button></section>
+<section id="ending" class="panel hidden"><small>THE LAST GATE</small><h2>رقصة الهلال الملكية</h2><p>في قاعة الجليد يكتمل اللحن الملكي. اجتزتِ العوالم العشرين، وحان وقت الرقصة الأخيرة.</p><button id="dance">ابدئي الرقصة الملكية</button><button id="endBack">القائمة</button></section><div id="mobileControls" class="mobile-controls hidden">
+ <div class="stick-area"><div id="stickBase" class="stick-base"><div id="stickKnob" class="stick-knob"></div></div></div>
+ <div class="mobile-actions">
+  <button id="mobileJump" aria-label="قفز">↑</button>
+  <button id="mobileInteract" aria-label="تفاعل">E</button>
+  <button id="mobilePuzzle" aria-label="لغز">F</button>
+ </div>
+ <button id="mobileFullscreen" class="mobile-fullscreen" aria-label="ملء الشاشة">⛶</button>
+</div>
+<div id="toast" class="toast hidden"></div><script type="module" src="game.js"></script></body></html>
