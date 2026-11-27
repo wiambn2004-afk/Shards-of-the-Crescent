@@ -37,6 +37,16 @@ jobs:
       - name: Add Android platform
         run: npx cap add android
 
+      - name: Prepare web assets
+        run: |
+          mkdir -p www
+          cp index.html style.css game.js www/
+          if [ -d data ]; then cp -R data www/data; fi
+          if [ -f manifest.webmanifest ]; then cp manifest.webmanifest www/; fi
+          mkdir -p www/icons
+          if [ -f icon-192.svg ]; then cp icon-192.svg www/icons/; fi
+          if [ -f icon-512.svg ]; then cp icon-512.svg www/icons/; fi
+          
       - name: Sync Android project
         run: npx cap sync android
 
